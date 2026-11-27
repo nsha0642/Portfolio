@@ -345,3 +345,10 @@ body {
   }
   .projects-grid { grid-template-columns: 1fr; }
 }
+
+.contact-wrap {
+  background: #05060a;
+  color: #fff;
+  padding: 0 16px 40px;
+  font-family: Inter, "Segoe UI", sans-serif;
+}

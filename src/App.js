@@ -1,6 +1,7 @@
 import React, { useEffect } from "react";
 import Navbar from "./Components/Navbar/Navbar";
-import Home from "./Components/Home/Home";
+import Home, { Contact } from "./Components/Home/Home";
+import Projects from "./Components/Projects/Projects";
 import Education from "./Components/Education/Education";
 import Experience from "./Components/Experience/Experience";
 import Achievements from "./Components/Achievements/Achievements";
@@ -17,6 +18,8 @@ const App = () => {
       <ScrollPortrait />
       <main>
         <Home />
+        <Projects />
+        <Contact />
         <Experience />
         <Education />
         <Skills />

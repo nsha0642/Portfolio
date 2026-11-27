@@ -5,6 +5,7 @@ import profilePic from "../../assets/profilePic.png";
 
 const navItems = [
   { id: "home", label: "Home" },
+  { id: "projects", label: "Projects" },
   { id: "experience", label: "Experience" },
   { id: "education", label: "Education" },
   { id: "skills", label: "Skills" },

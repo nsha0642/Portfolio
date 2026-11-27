@@ -7,30 +7,6 @@ import profilePic from "../../assets/profilePic.png";
 import HorizonBackground from "../AnimateUI/HorizonBackground";
 import { buttonMotion, useSectionReveal } from "../../utils/animations";
 
-const projects = [
-  {
-    title: "ElderCare Assist System",
-    date: "October 2025",
-    tech: "React | FastAPI | OpenAI SDK",
-    points: [
-      "Led the design and development of an AI-powered healthcare platform for patients, caregivers, and doctors, delivering critical modules including shared health tracking, geo-fencing alerts, and intelligent care workflows.",
-      "Defined user stories, functional requirements, and system design models (DSM/UML) to translate healthcare use cases into scalable technical implementation.",
-      "Architected and developed backend services using FastAPI, integrating AI-driven conversational workflows and healthcare data interactions to support reminders, alerts, and patient assistance.",
-      "Collaborated in an Agile development environment, contributing to sprint planning, task execution, testing, and iterative delivery of a modular full-stack healthcare solution.",
-    ],
-  },
-  {
-    title: "Personal Portfolio",
-    date: "December 2025",
-    tech: "React | JavaScript | HTML | CSS | GitHub Pages",
-    points: [
-      "Designed and developed a personal portfolio website to showcase technical projects, professional experience, and skills through a responsive and user-focused web interface.",
-      "Built reusable frontend components and structured navigation to create a clean, maintainable, and accessible user experience across devices.",
-      "Deployed and maintained the application using GitHub Pages, managing version control, iterative enhancements, and production updates independently.",
-    ],
-  },
-];
-
 const Home = () => {
   const sectionRef = useRef(null);
   useSectionReveal(sectionRef, { targets: ".home-animate" });
@@ -64,23 +40,16 @@ const Home = () => {
           </div>
         </div>
       </div>
+    </section>
+  );
+};
 
-      <div id="projects" className="projects-section home-animate">
-        <p className="section-kicker">SELECTED WORK</p>
-        <h2 className="section-title">Projects built around real people</h2>
-        <div className="projects-grid">
-          {projects.map((project, index) => (
-            <motion.article key={project.title} className="project-card" whileHover={{ y: -8 }}>
-              <span className="project-number">0{index + 1}</span>
-              <p className="project-date">{project.date}</p>
-              <h3 className="project-card-title">{project.title}</h3>
-              <p className="project-tech">{project.tech}</p>
-              <ul className="project-points">{project.points.map((point) => <li key={point}>{point}</li>)}</ul>
-            </motion.article>
-          ))}
-        </div>
-      </div>
+export const Contact = () => {
+  const sectionRef = useRef(null);
+  useSectionReveal(sectionRef, { targets: ".home-animate" });
 
+  return (
+    <section className="contact-wrap" ref={sectionRef}>
       <div id="contact" className="contact-section home-animate">
         <p className="section-kicker">LET'S BUILD SOMETHING USEFUL</p>
         <h2 className="section-title">Start a conversation</h2>
