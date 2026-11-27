@@ -1,0 +1,67 @@
+/* Shared layout rules, loaded after component styles so every section
+   lines up on the same grid and uses the same heading pattern. */
+:root { --content-width: 1100px; --section-pad: 110px; }
+
+html, html body { background: #05060a; }
+main .home-hero { width: min(var(--content-width), calc(100% - 32px)); }
+
+/* One content width for every section */
+main .experience-container,
+main .education-section > .container,
+main .skills-container,
+main .achievements-container {
+  width: min(var(--content-width), calc(100% - 32px));
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+.case-study { width: min(var(--content-width), calc(100% - 32px)); }
+
+/* Same vertical rhythm for every section */
+.experience-section,
+.education-section,
+.skills-section,
+.achievements-section {
+  padding-top: var(--section-pad);
+  padding-bottom: var(--section-pad);
+  min-height: 0;
+}
+.projects-showcase { padding-top: var(--section-pad); padding-bottom: 20px; }
+
+/* Shared section heading: kicker, title, optional lede */
+.section-kicker { text-align: center; margin: 0 0 12px; }
+.section-title { text-align: center; margin: 0 auto 18px; }
+.projects-head { margin-bottom: 56px; }
+.projects-head .section-title { font-size: 1.8rem; }
+.experience-summary, .projects-lede { max-width: 640px; margin-left: auto; margin-right: auto; text-align: center; color: #b8c2d0; }
+.education-section .section-title,
+.skills-section .section-title,
+.achievements-section .section-title { margin-bottom: 48px; }
+
+/* Contact: no margin collapse (it exposed a white band above the card) */
+.contact-wrap { display: flow-root; padding: 0 16px var(--section-pad); }
+.contact-wrap .contact-section {
+  width: min(var(--content-width), 100%);
+  max-width: none;
+  margin: 0 auto;
+}
+.contact-wrap .contact-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 32px; max-width: 760px; margin: 28px auto 0; }
+
+@media (max-width: 768px) {
+  :root { --section-pad: 72px; }
+  .contact-wrap .contact-list { grid-template-columns: 1fr; }
+}
+
+/* Card grids fill the shared width */
+.education-timeline { width: 100%; align-items: stretch; gap: 20px; }
+.education-timeline .education-card { width: 100%; max-width: none; }
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+.achievements-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.skills-card, .achievement-card { width: 100%; max-width: none; margin: 0; }
+
+@media (max-width: 768px) {
+  .skills-grid { grid-template-columns: 1fr; }
+  .achievements-grid { grid-template-columns: 1fr; }
+  main .education-card { align-items: flex-start; text-align: left; padding: 22px 20px; }
+  main .education-card .edu-details { text-align: left; }
+}

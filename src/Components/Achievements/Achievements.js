@@ -21,9 +21,8 @@ const Achievements = () => {
       </div>
 
       <div className="container achievements-container">
-        <h2 className="section-title text-2xl font-semibold text-pink-400">
-          Achievements
-        </h2>
+        <p className="section-kicker">RECOGNITION</p>
+        <h2 className="section-title">Achievements</h2>
 
         <div className="achievements-grid">
           <motion.article className="achievement-card" {...hoverLift}>
@@ -33,7 +32,7 @@ const Achievements = () => {
             <ul className="achievement-list">
               {[
                 "Awarded Best Team Player of the Quarter at Infosys for consistent delivery and collaboration.",
-                "Ranked among top performers in the DX Unit at Infosys with a Digital Quotient score of 145, earning recognition and rewards from leadership for outstanding performance.",
+                "Ranked among the top performers in the DX unit at Infosys with a Digital Quotient score of 145, and was recognised and rewarded by leadership.",
               ].map((item) => (
                 <motion.li
                   key={item}

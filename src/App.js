@@ -8,6 +8,7 @@ import Achievements from "./Components/Achievements/Achievements";
 import Skills from "./Components/Skills/Skills";
 import ScrollPortrait from "./Components/AnimateUI/ScrollPortrait";
 import { setupLenis } from "./utils/animations";
+import "./styles/layout.css";
 
 const App = () => {
   useEffect(() => setupLenis(), []);

@@ -95,7 +95,7 @@ const Capstone = () => (
             <Stat value="+8.3" label="NSD points from 557 extra expert outlines (33 validation scans)" />
             <Stat value="+0.063" label="Dice: a patient's own report places the target better than another's" />
           </div>
-          <p>A 50-page final report with a clear, honest answer. Reports do localise the tumour, but none of the four boundary mechanisms beat its matched control. The client's most effective lever was more expert outlines, which we measured at +6.7 to +8.3 NSD points. We also delivered a softer inference cut-off and an offline app to explore every model on real scans.</p>
+          <p>We wrote up the results in a 50-page final report. Reports do help locate the tumour, but none of the four boundary methods beat its matched control. The biggest gain for the client came from adding more expert outlines (+6.7 to +8.3 NSD points). We also delivered a softer inference cut-off and an offline app for exploring every model on real scans.</p>
         </>,
       ]} />
     </div>
@@ -111,7 +111,7 @@ const Capstone = () => (
           <li>Extracted size and margin with Llama 3.1 8B behind a <strong>source-text validator</strong> that rejects ducts, nodes and earlier scans.</li>
           <li>Added a <strong>gradient-conflict guard</strong> so a report target can never pull against the expert mask.</li>
         </ul>
-        <p className="cs-honest">Result: fine-tuning raised boundary accuracy from 37.99% to 42.75% NSD. But the same gain came from ordinary fine-tuning (−0.18 points over three seeds). Margins appeared in only 10.6% of reports, so we reported a well-controlled negative rather than a flattering one.</p>
+        <p className="cs-honest">Result: fine-tuning with these targets raised boundary accuracy (NSD) from 37.99% to 42.75%. Ordinary fine-tuning gave the same gain (a −0.18 point difference over three seeds), and only 10.6% of reports mentioned a margin at all, so we reported this as a negative result.</p>
       </div>
       <MarginBand />
     </section>
@@ -204,11 +204,11 @@ const AshVault = () => (
       <div className="cs-visual"><div className="cs-sticky"><VaultSim /></div></div>
       <StarRail steps={[
         <>
-          <p>Design a context-aware device through a more-than-human lens. We studied <em>Banksia canei</em>, a serotinous species that keeps its seeds in woody follicles until fire opens them.</p>
+          <p>The brief was to design a context-aware device with a more-than-human focus. We chose <em>Banksia canei</em>, a serotinous species that keeps its seeds in woody follicles until fire opens them.</p>
           <p>Once released, the seeds are exposed on hot, dry ground. After the 2019 to 2020 bushfires, one isolated population had no surviving plants and no remaining seed bank.</p>
         </>,
         <>
-          <p>We took a stance of <strong>restrained intervention</strong>: never force a follicle open, only extend its shelter for one vulnerable moment. The design went through three stages:</p>
+          <p>Our rule was <strong>restrained intervention</strong>: the device never forces a follicle open. It only shelters seeds for a short time after the plant releases them. The design went through three stages:</p>
           <ul className="cs-list">
             <li><strong>Sketch:</strong> a split annular collector that closes around a stem.</li>
             <li><strong>CAD and electronics:</strong> modelled in Fusion 360 and SolidWorks, then wired on a breadboard.</li>
@@ -226,7 +226,7 @@ const AshVault = () => (
             <Stat value="2" label="email alerts: intake opened, then seeds ready" />
             <Stat value="1 s" label="live dashboard refresh, with local fallbacks if AI or network fails" />
           </div>
-          <p>A working indoor prototype that combines heat-triggered intake, timed closure, seed sensing, two email notifications and a live dashboard. We documented its limits honestly: PLA is not fire-rated, and a field version would need a metal body, real-seed germination trials, and conversations with ecologists and Traditional Owners.</p>
+          <p>We built a working indoor prototype with a heat-triggered intake, timed closing, seed sensing, two email alerts and a live dashboard. We were also clear about its limits: PLA is not fire-rated, and a field version would need a metal body, trials with real seeds, and input from ecologists and Traditional Owners.</p>
         </>,
       ]} />
     </div>
@@ -246,8 +246,8 @@ const Projects = () => {
     <section id="projects" className="projects-showcase" ref={ref}>
       <div className="projects-head">
         <p className="section-kicker">SELECTED WORK</p>
-        <h2 className="projects-title">Projects, told the <span>STAR</span> way</h2>
-        <p className="projects-lede">What was asked, how we did it, what we used and what we delivered.</p>
+        <h2 className="section-title">Projects</h2>
+        <p className="projects-lede">Each project follows the same four steps: what was asked, how we did it, what we used and what we delivered.</p>
       </div>
       <Capstone />
       <AshVault />

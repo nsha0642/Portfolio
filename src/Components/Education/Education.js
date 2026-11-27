@@ -20,7 +20,8 @@ const Education = () => {
       </div>
 
       <div className="container fade-in-page">
-        <h2 className="section-title fade-in-section">Education</h2>
+        <p className="section-kicker">WHERE I STUDIED</p>
+        <h2 className="section-title">Education</h2>
 
         <div className="education-timeline">
           <motion.article className="education-card" {...hoverLift}>
@@ -32,11 +33,10 @@ const Education = () => {
                 <AcademicCapIcon width={22} height={22} aria-hidden="true" /> Master of Computer
                 Science
               </h3>
-              <p className="edu-institute">The University of Sydney (2025 - Present)</p>
+              <p className="edu-institute">The University of Sydney (2025 – present)</p>
               <p className="edu-desc">
-                Currently pursuing a specialization in{" "}
-                <strong>Human-Computer Interaction (HCI)</strong> with a current{" "}
-                <strong>WAM of 71 / 100</strong> and expected completion in December 2026.
+                Specialising in <strong>Human-Computer Interaction (HCI)</strong>, with a current{" "}
+                <strong>WAM of 73/100</strong>. Expected to finish in December 2026.
               </p>
             </div>
           </motion.article>
@@ -49,7 +49,7 @@ const Education = () => {
               <h3>B.E. Mechanical Engineering</h3>
               <p className="edu-institute">SRM TRP Engineering College (2021)</p>
               <p className="edu-desc">
-                Graduated with <strong>CGPA: 8.22 / 10</strong>.
+                Graduated with a <strong>CGPA of 8.22/10</strong>.
               </p>
             </div>
           </motion.article>
@@ -62,9 +62,8 @@ const Education = () => {
               <h3>Higher Secondary Education</h3>
               <p className="edu-institute">Don Bosco Mat. Hr. Sec. School</p>
               <p className="edu-desc">
-                Completed schooling with strong STEM performance, including{" "}
-                <strong>93.5%</strong> in secondary examinations and <strong>79.5%</strong> in
-                higher secondary education.
+                Scored <strong>93.5%</strong> in the secondary (Class 10) exams and{" "}
+                <strong>79.5%</strong> in the higher secondary (Class 12) exams.
               </p>
             </div>
           </motion.article>

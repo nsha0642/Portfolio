@@ -35,7 +35,7 @@ const toolsAndOther = [
 
 const interests = [
   "Human-Computer Interaction",
-  "Cyber Security",
+  "Cybersecurity",
   "Scalable Systems",
   "Product Development",
 ];
@@ -91,9 +91,8 @@ const Skills = () => {
       </div>
 
       <div className="container skills-container">
-        <h2 className="section-title text-2xl font-semibold text-pink-400">
-          Skills &amp; Interests
-        </h2>
+        <p className="section-kicker">WHAT I WORK WITH</p>
+        <h2 className="section-title">Skills &amp; Interests</h2>
 
         <div className="skills-grid">
           {skillSections.map((section) => {
