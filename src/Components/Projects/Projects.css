@@ -172,6 +172,9 @@
 
 /* ===== AshVault simulator ===== */
 .vault-sim { background: var(--pj-panel); border: 1px solid rgba(61, 220, 151, 0.22); border-radius: 22px; padding: 18px; display: grid; gap: 14px; }
+.vs-panel { display: grid; gap: 16px; }
+.vs-actions { padding-top: 4px; }
+.vs-note { margin-top: -4px; line-height: 1.5; }
 .vs-stage { position: relative; overflow: hidden; border-radius: 16px; background: radial-gradient(circle at 50% 30%, #12202a, #070a10 70%); }
 .vs-stage::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 100%, rgba(255, 122, 47, 0.5), transparent 70%); opacity: 0; transition: opacity 0.8s; pointer-events: none; }
 .vs-stage.is-hot::before { opacity: 1; }
